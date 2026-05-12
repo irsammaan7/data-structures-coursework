@@ -1,0 +1,3 @@
+﻿Suggested GitHub description:
+Data structures & algorithms coursework in C++.
+

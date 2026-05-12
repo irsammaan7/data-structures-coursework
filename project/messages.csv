@@ -1,0 +1,6 @@
+id,priority,source,destination,payload
+1,5,M1,M2,Hello from M1 to M2
+2,8,M2,M1,Hello from M2 to M1
+3,3,M3,M1,Hello from M3 to M1
+4,7,M1,M4,Hello from M1 to M4
+5,6,M4,M2,Hello from M4 to M2

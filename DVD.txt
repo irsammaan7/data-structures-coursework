@@ -1,0 +1,5 @@
+fikren,irsam,irsam,abubaker,netflix,10
+ikhtilaaf,ayan,ahsan,wasey,universal,8
+commando,ali,tahir,fahd,disney,6
+WAR,eman,nadeem,moiz,newyork,4
+tekken,mudassir,chaudhry,taha,chicago,2
